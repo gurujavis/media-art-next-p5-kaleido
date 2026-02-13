@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+html, body {
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  background: #000;
+}
+
+kbd {
+  @apply inline-block px-2 py-0.5 rounded bg-white/10 border border-white/20 text-xs font-mono;
+}
